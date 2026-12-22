@@ -1,0 +1,47 @@
+/* PokeDS - estilo "Nintendo DS" */
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+html, body {
+  height: 100%;
+  background: radial-gradient(circle at 50% 30%, #17332a 0%, #0a1410 70%);
+  font-family: "Courier New", monospace;
+  color: #d8ffe8;
+  overflow: hidden;
+}
+
+#moldura {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+  padding: 16px;
+}
+
+canvas#game {
+  width: min(96vw, calc((100vh - 120px) * 1.5), 960px);
+  height: auto;
+  aspect-ratio: 3 / 2;
+  background: #9ed36a;
+  image-rendering: pixelated;
+  image-rendering: crisp-edges;
+  border: 6px solid #203a43;
+  border-radius: 10px;
+  box-shadow:
+    0 0 0 2px #9be7ff,
+    0 12px 40px rgba(0, 0, 0, 0.6);
+}
+
+#controles {
+  font-size: 12px;
+  line-height: 1.7;
+  text-align: center;
+  color: #9be7ff;
+  opacity: 0.85;
+  user-select: none;
+}
+
+@media (max-width: 600px) {
+  #controles { font-size: 10px; }
+}
